@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    border: 0;
+    background-color: lightgreen;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: #132A13;
+}
+
+a:hover {
+    color: #90A955;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: white;
+    padding: 1vw;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 1%;
+    gap: 1vw;
+    /* font-size: clamp(2pt, 1.2vw, 48pt); */
+    font-size: 1em;
+}
+
+.menu > a {
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #132A13;
+}
+
+.menu > a:hover {
+    border-color: #90A955;
+}
+
+main {
+    background-color: white;
+    flex: 1;
+}
+
+main > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+}
+
+.fundo-principal {
+    width: 100%;
+    max-height: 70vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+footer {
+    background-color: #132A13;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    padding: 1vw;
+}
+
+.logo {
+    color: #132A13;
+    margin-right: 100px;
+}
+
+.logo-destaque {
+    color: #4F772D;
+}
+
+.logo-escuro {
+    color: white;
+    margin-right: 100px;
+}
+
+.logo-escuro-destaque {
+    color: #90A955
+}
