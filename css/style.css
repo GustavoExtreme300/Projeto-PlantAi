@@ -1,3 +1,11 @@
+:root {
+    --cor-principal: #132A13;
+    --cor-principal-tema-escuro: white;
+    --cor-destaque: #90A955;
+    --cor-destaque-logo: #4F772D;
+    --cor-destaque-logo-tema-escuro: #90A955;
+}
+
 body {
     margin: 0;
     border: 0;
@@ -9,12 +17,16 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+p {
+    font-size: 14pt;
+}
+
 a {
-    color: #132A13;
+    color: var(--cor-principal);
 }
 
 a:hover {
-    color: #90A955;
+    color: var(--cor-destaque);
 }
 
 header {
@@ -35,14 +47,14 @@ header {
     font-size: 1em;
 }
 
-.menu > a {
+.menu>a {
     text-decoration: none;
     padding-bottom: 5px;
-    border-bottom: 2px solid #132A13;
+    border-bottom: 2px solid var(--cor-principal);
 }
 
-.menu > a:hover {
-    border-color: #90A955;
+.menu>a:hover {
+    border-color: var(--cor-destaque);
 }
 
 main {
@@ -50,43 +62,99 @@ main {
     flex: 1;
 }
 
-main > div {
+main>div {
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 2vw;
+    flex-direction: column;
+}
+
+.bloco-texto-subtitulo {
+    border-bottom: 1px solid black;
+    margin-bottom: 0;
+}
+
+.bloco-texto {
+    width: 50%;
+    padding-left: 1vw;
+    text-align: justify;
 }
 
 .fundo-principal {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.3),
+            rgba(0, 0, 0, 0.3)
+        ),
+        url('../img/plantacao.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    width: 100%;
+    min-height: 70vh;
+}
+
+.frase {
+    color: white;
+    font-size: 24pt;
+    width: 50%;
+    padding-left: 1vw;
+}
+
+/* .fundo-principal > img {
     width: 100%;
     max-height: 70vh;
     object-fit: cover;
     object-position: center;
-}
+} */
 
 footer {
-    background-color: #132A13;
+    background-color: var(--cor-principal);
     margin-top: auto;
     display: flex;
     align-items: center;
     padding: 1vw;
 }
 
+.menu-rodape {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 1%;
+    gap: 1vw;
+    /* font-size: clamp(2pt, 1.2vw, 48pt); */
+    font-size: 1em;
+}
+
+.menu-rodape>a {
+    color: white;
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: 2px solid white;
+}
+
+.menu-rodape>a:hover {
+    color: var(--cor-destaque);
+    border-color: var(--cor-destaque);
+}
+
 .logo {
-    color: #132A13;
+    color: var(--cor-principal);
     margin-right: 100px;
 }
 
 .logo-destaque {
-    color: #4F772D;
+    color: var(--cor-destaque-logo);
 }
 
 .logo-escuro {
-    color: white;
+    color: var(--cor-principal-tema-escuro);
     margin-right: 100px;
 }
 
 .logo-escuro-destaque {
-    color: #90A955
+    color: var(--cor-destaque-logo-tema-escuro);
 }
