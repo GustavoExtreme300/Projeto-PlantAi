@@ -1,5 +1,5 @@
 :root {
-    --cor-fundo-pagina: lightgreen;
+    --cor-fundo-pagina: white;
     --cor-fundo: white;
 
     --cor-cabecalho: white;
@@ -13,6 +13,8 @@
 
     --cor-destaque-logo: #4F772D;
     --cor-destaque-logo-tema-escuro: #90A955;
+    
+    --cor-sombra-padrao: rgba(0, 0, 0, 0.4);
 }
 
 body {
@@ -49,6 +51,8 @@ header, footer {
 
 header {
     background-color: var(--cor-cabecalho);
+    z-index: 10;
+    box-shadow: 0 10px 8px var(--cor-sombra-padrao)
 }
 
 .menu {
@@ -95,6 +99,7 @@ main {
 
     width: 100%;
     min-height: 70vh;
+    border-radius: 0 0 10px 10px;
 }
 
 .frase {
@@ -102,6 +107,14 @@ main {
     font-size: 24pt;
     width: 50%;
     padding-left: 2vw;
+}
+
+.secao-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 2%;
+    padding-bottom: 2%;
 }
 
 .bloco-texto-subtitulo {
@@ -113,15 +126,54 @@ main {
 .bloco-texto {
     display: flex;
     flex-direction: column;
+    flex: 3;
+    min-width: 0;
 
-    width: 50%;
-    padding-left: 2vw;
+    padding-left: 2%;
     text-align: justify;
+
+    padding-right: 5%;
+    border-right: 1px solid;
+}
+
+.descubra-mais {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+
+    flex: 2;
+
+    font-size: 2em;
+    font-weight: bold;
+    gap: 10%;
+
+}
+
+.botao-descubra-mais {
+    background-color: var(--cor-destaque);
+    border-radius: 100px;
+    padding: 40px;
+    
+    color: var(--cor-fonte-tema-escuro);
+    text-decoration: none;
+    text-align: center;
+
+    transition: box-shadow 0.2s;
+}
+
+.botao-descubra-mais:hover {
+    color: var(--cor-fonte-tema-escuro);
+    text-decoration: underline;
+    box-shadow: 0 4px 8px var(--cor-sombra-padrao)
 }
 
 footer {
     background-color: var(--cor-rodape);
     margin-top: auto;
+    border-radius: 10px 10px 0 0;
 }
 
 .menu-rodape {
@@ -130,7 +182,6 @@ footer {
     margin-left: auto;
     margin-right: 1%;
     gap: 1vw;
-    /* font-size: clamp(2pt, 1.2vw, 48pt); */
     font-size: 1em;
 }
 
