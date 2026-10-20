@@ -1,9 +1,0 @@
-@media (max-width: 768px) {
-    .menu {
-        position: fixed;
-
-        width: 50vw;
-        right: -55vw;
-        height: 100vh;
-    }
-}
