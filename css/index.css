@@ -1,10 +1,8 @@
 /* CSS DESKTOP */
-main {
-    flex: 1;
 
-    background-color: var(--cor-fundo);
-}
-
+/* :root {
+    --cor-fundo-pagina: white;
+} */
 .fundo-principal {
     display: flex;
     flex-direction: row;
@@ -24,7 +22,6 @@ main {
     background-size: cover;
     background-position: center;
 
-    border-radius: 0 0 10px 10px;
 }
 
 .frase {
@@ -41,9 +38,16 @@ main {
     flex-direction: row;
 
     justify-content: space-between;
+    
+    background-color: var(--cor-fundo);
+    border-radius: 10px;
 
-    padding-top: 2%;
-    padding-bottom: 2%;
+    padding: 1%;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+
+    margin-top: 1vh;
+    margin-bottom: 1vh;
 }
 
 .bloco-texto {
@@ -53,7 +57,6 @@ main {
     flex: 3;
     min-width: 0;
 
-    padding-left: 2%;
     padding-right: 5%;
     /* max-width: 100%; */ /* VER ISSO DEPOIS, PRA CELULAR COM TELA MT PEQUENA */
 
@@ -129,8 +132,8 @@ main {
 
         flex: 1;
 
-        padding-left: 2%;
-        padding-right: 2%;
+        padding-left: 5vw;
+        padding-right: 5vw;
 
         text-align: justify;
 

@@ -1,0 +1,91 @@
+/* CSS DESKTOP */
+
+main {
+    background-color: var(--cor-destaque-2);
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    margin: 2vw;
+    padding: 3vw;
+    border-radius: 10px;
+
+    background-color: white;
+}
+
+.separador {
+    width: 100%;
+    border-color: var(--cor-destaque);
+}
+
+.nomes {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 2vw;
+}
+
+.nome {
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--cor-destaque-2);
+}
+
+#ultimo-nome {
+    border: 0;
+    padding-bottom: 0;
+}
+
+.nomes ul {
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.fale-conosco {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 2vw;
+}
+
+.fale-conosco input[type=text], input[type=email], textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  border: 2px solid var(--cor-destaque-2);
+  border-radius: 8px;
+
+  resize: none;
+  overflow-y: visible;
+}
+
+.fale-conosco input[type=submit] {
+    width: 30%;
+    padding: 10px;
+    color: var(--cor-fonte-tema-escuro);
+    background-color: var(--cor-destaque-2);
+    border: 0;
+    border-radius: 10px;
+}
+
+/* CSS CELULAR */
+@media (max-width: 899px) {
+    .fale-conosco input[type=submit] {
+        width: 100%
+    }
+
+    .nomes ul {
+        padding-left: 5vw;
+    }
+}

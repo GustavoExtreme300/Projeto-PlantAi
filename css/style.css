@@ -1,6 +1,6 @@
 /* VARIAVEIS */
 :root {
-    --cor-fundo-pagina: white;
+    --cor-fundo-pagina: #31572C;
     --cor-fundo: white;
 
     --cor-cabecalho: white;
@@ -9,6 +9,7 @@
     --cor-fonte: #132A13;
     --cor-fonte-tema-escuro: white;
     --cor-destaque: #90A955;
+    --cor-destaque-2: #31572C;
 
     --cor-fonte-paragrafo: black;
 
@@ -44,6 +45,12 @@ body {
     background-color: var(--cor-fundo-pagina);
 
     font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    flex: 1;
+
+    background-color: var(--cor-fundo-pagina);
 }
 
 p {
