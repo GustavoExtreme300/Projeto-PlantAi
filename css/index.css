@@ -1,8 +1,5 @@
 /* CSS DESKTOP */
 
-/* :root {
-    --cor-fundo-pagina: white;
-} */
 .fundo-principal {
     display: flex;
     flex-direction: row;

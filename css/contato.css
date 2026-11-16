@@ -1,9 +1,4 @@
 /* CSS DESKTOP */
-
-main {
-    background-color: var(--cor-destaque-2);
-}
-
 .contato {
     display: flex;
     flex-direction: column;
@@ -19,7 +14,7 @@ main {
 
 .separador {
     width: 100%;
-    border-color: var(--cor-destaque);
+    border-color: var(--cor-destaque-2);
 }
 
 .nomes {
@@ -77,6 +72,13 @@ main {
     background-color: var(--cor-destaque-2);
     border: 0;
     border-radius: 10px;
+    cursor: pointer;
+
+    transition: box-shadow 0.1s ease-out;
+}
+
+.fale-conosco input[type=submit]:hover {
+    box-shadow: 2px 2px 5px 0 var(--cor-sombra-padrao);
 }
 
 /* CSS CELULAR */
@@ -87,5 +89,9 @@ main {
 
     .nomes ul {
         padding-left: 5vw;
+    }
+
+    #subtitulo {
+        text-align: center;
     }
 }
