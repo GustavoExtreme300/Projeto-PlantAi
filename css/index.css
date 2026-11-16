@@ -55,6 +55,7 @@ main {
 
     padding-left: 2%;
     padding-right: 5%;
+    /* max-width: 100%; */ /* VER ISSO DEPOIS, PRA CELULAR COM TELA MT PEQUENA */
 
     text-align: justify;
 
@@ -134,6 +135,7 @@ main {
         text-align: justify;
 
         margin-bottom: 10px;
+        border-right: 0;
     }
 
     .bloco-texto::after {

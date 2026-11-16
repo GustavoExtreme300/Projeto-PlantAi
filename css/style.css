@@ -236,7 +236,8 @@ footer {
 
         color: var(--cor-fonte-tema-escuro);
 
-        word-break: break-word;
+        /* word-break: break-word; */
+        overflow-wrap: break-word;
     }
 
     .menu>a:hover {
