@@ -7,7 +7,7 @@
 
 .separador-preto {
     width: 100%;
-    border-color: black;
+    border-color: var(--cor-fonte-paragrafo);
 }
 
 .plantas {
@@ -67,11 +67,12 @@
 .planta > img {
     width: 25%;
     /* border: 1px solid black; */
-    border-top-left-radius: inherit;
-    border-bottom-left-radius: inherit;
-    border-right: 1px solid black;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-right: 1px solid var(--cor-fonte-paragrafo);
     margin-top: 1%;
     margin-bottom: 1%;
+    padding-right: 1%;
 }
 
 /* CSS CELULAR */
@@ -88,8 +89,8 @@
 
     .planta > img {
         width: 95%;
+        padding-right: 0;
         border-right: 0;
-
         border-radius: 0;
     }
 }
