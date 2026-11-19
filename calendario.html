@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PlantAí: Calendário de Plantio</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/calendario.css">
 </head>
 
 <body>
@@ -23,12 +24,130 @@
             <a href="./tipo-plantas.html">Tipos de Plantas</a>
             <a href="./sugestoes.html">Sugestões</a>
             <a href="./pragas.html">Como lidar com pragas</a>
-            <a href="./calendario.html">Calendário de plantio</a>
+            <a href="./calendario.html" aria-current="page">Calendário de plantio</a>
             <a href="./referencias.html">Referências</a>
         </nav>
     </header>
 
     <main>
+        <section class="calendario">
+            <div class="calendario-introducao">
+                <p class="calendario-etiqueta">Cultivo mês a mês</p>
+                <h2>Calendário de plantio</h2>
+                <p class="calendario-resumo">
+                    Descubra quando plantar algumas hortaliças e cultive alimentos frescos
+                    junto com a sua comunidade.
+                </p>
+            </div>
+
+            <section class="calendario-conteudo" aria-labelledby="titulo-epocas">
+                <div class="calendario-cabecalho">
+                    <div>
+                        <h3 id="titulo-epocas">Épocas para plantar</h3>
+                        <p>Selecione um mês para ver o que pode entrar na sua horta.</p>
+                    </div>
+                    <div class="filtro-mes">
+                        <label for="filtro-mes">Filtrar por mês</label>
+                        <select id="filtro-mes">
+                            <option value="todos">Todos os meses</option>
+                            <option value="jan">Janeiro</option>
+                            <option value="fev">Fevereiro</option>
+                            <option value="mar">Março</option>
+                            <option value="abr">Abril</option>
+                            <option value="mai">Maio</option>
+                            <option value="jun">Junho</option>
+                            <option value="jul">Julho</option>
+                            <option value="ago">Agosto</option>
+                            <option value="set">Setembro</option>
+                            <option value="out">Outubro</option>
+                            <option value="nov">Novembro</option>
+                            <option value="dez">Dezembro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="resultado-filtro" id="resultado-filtro" aria-live="polite">
+                    Exibindo 16 vegetais.
+                </p>
+
+                <div class="tabela-calendario">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Vegetal</th>
+                                <th scope="col">Meses indicados para o plantio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-meses="ago set out">
+                                <th scope="row"><span aria-hidden="true">🍅</span> Tomate</th>
+                                <td data-label="Meses indicados">Agosto, setembro e outubro</td>
+                            </tr>
+                            <tr data-meses="fev jul ago set">
+                                <th scope="row"><span aria-hidden="true">🍆</span> Berinjela</th>
+                                <td data-label="Meses indicados">Fevereiro, julho, agosto e setembro</td>
+                            </tr>
+                            <tr data-meses="fev mar ago set">
+                                <th scope="row"><span aria-hidden="true">🥒</span> Pepino</th>
+                                <td data-label="Meses indicados">Fevereiro, março, agosto e setembro</td>
+                            </tr>
+                            <tr data-meses="ago">
+                                <th scope="row"><span aria-hidden="true">🎃</span> Abóbora</th>
+                                <td data-label="Meses indicados">Agosto</td>
+                            </tr>
+                            <tr data-meses="fev mar ago set">
+                                <th scope="row"><span aria-hidden="true">🥒</span> Abobrinha</th>
+                                <td data-label="Meses indicados">Fevereiro, março, agosto e setembro</td>
+                            </tr>
+                            <tr data-meses="fev mar ago set">
+                                <th scope="row"><span aria-hidden="true">🍉</span> Melancia</th>
+                                <td data-label="Meses indicados">Fevereiro, março, agosto e setembro</td>
+                            </tr>
+                            <tr data-meses="fev mar abr mai">
+                                <th scope="row"><span aria-hidden="true">🌽</span> Milho</th>
+                                <td data-label="Meses indicados">Fevereiro, março, abril e maio</td>
+                            </tr>
+                            <tr data-meses="fev mar ago">
+                                <th scope="row"><span aria-hidden="true">🌿</span> Quiabo</th>
+                                <td data-label="Meses indicados">Fevereiro, março e agosto</td>
+                            </tr>
+                            <tr data-meses="set out nov">
+                                <th scope="row"><span aria-hidden="true">🍓</span> Morango</th>
+                                <td data-label="Meses indicados">Setembro, outubro e novembro</td>
+                            </tr>
+                            <tr data-meses="out nov dez">
+                                <th scope="row"><span aria-hidden="true">🥔</span> Batata</th>
+                                <td data-label="Meses indicados">Outubro, novembro e dezembro</td>
+                            </tr>
+                            <tr data-meses="fev mar out nov">
+                                <th scope="row"><span aria-hidden="true">🥬</span> Alface</th>
+                                <td data-label="Meses indicados">Fevereiro, março, outubro e novembro</td>
+                            </tr>
+                            <tr data-meses="out nov">
+                                <th scope="row"><span aria-hidden="true">🧅</span> Cebola</th>
+                                <td data-label="Meses indicados">Outubro e novembro</td>
+                            </tr>
+                            <tr data-meses="out nov dez jan">
+                                <th scope="row"><span aria-hidden="true">🧄</span> Alho</th>
+                                <td data-label="Meses indicados">Outubro, novembro, dezembro e janeiro</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="sem-resultados" id="sem-resultados" hidden>
+                        Nenhum vegetal indicado para este mês na tabela. Tente outro mês.
+                    </p>
+                </div>
+
+                <aside class="nota-calendario">
+                    <span aria-hidden="true">🌱</span>
+                    <p>
+                        <strong>Dica para a sua horta:</strong> estas épocas são uma referência geral.
+                        O clima e a região podem mudar o melhor período de plantio; procure também
+                        orientações de agricultores e técnicos locais.
+                    </p>
+                </aside>
+            </section>
+        </section>
     </main>
 
     <footer>
@@ -42,6 +161,29 @@
             <a href="./contato.html">Contato</a>
         </nav>
     </footer>
+    <script>
+        const filtroMes = document.querySelector("#filtro-mes");
+        const linhasVegetais = Array.from(document.querySelectorAll("tbody tr"));
+        const resultadoFiltro = document.querySelector("#resultado-filtro");
+        const semResultados = document.querySelector("#sem-resultados");
+
+        filtroMes.addEventListener("change", () => {
+            const mesSelecionado = filtroMes.value;
+            let quantidadeVisivel = 0;
+
+            linhasVegetais.forEach((linha) => {
+                const meses = linha.dataset.meses.split(" ");
+                const deveExibir = mesSelecionado === "todos" || meses.includes(mesSelecionado);
+                linha.hidden = !deveExibir;
+                quantidadeVisivel += deveExibir ? 1 : 0;
+            });
+
+            resultadoFiltro.textContent = mesSelecionado === "todos"
+                ? `Exibindo ${quantidadeVisivel} vegetais.`
+                : `${quantidadeVisivel} ${quantidadeVisivel === 1 ? "vegetal indicado" : "vegetais indicados"} neste mês.`;
+            semResultados.hidden = quantidadeVisivel > 0;
+        });
+    </script>
 </body>
 
 </html>
