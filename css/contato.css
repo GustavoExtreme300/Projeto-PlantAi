@@ -68,7 +68,7 @@
   color: var(--cor-fonte-paragrafo);
 }
 
-.fale-conosco input[type=submit] {
+.fale-conosco input[type=submit], input[type=reset] {
     width: 30%;
     padding: 10px;
     color: var(--cor-fonte-tema-escuro);
@@ -80,15 +80,16 @@
     transition: box-shadow 0.1s ease-out, border 0.1s ease-out;
 }
 
-.fale-conosco input[type=submit]:hover {
+.fale-conosco input[type=submit]:hover, input[type=reset]:hover {
     border: 2px solid var(--cor-fonte-paragrafo);
     box-shadow: 2px 2px 5px 0 var(--cor-sombra-padrao);
 }
 
 /* CSS CELULAR */
 @media (max-width: 899px) {
-    .fale-conosco input[type=submit] {
-        width: 100%
+    .fale-conosco input[type=submit], input[type=reset] {
+        width: 100%;
+        margin-bottom: 5%;
     }
 
     .nomes ul {

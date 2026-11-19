@@ -70,20 +70,21 @@
             <hr class="separador">
             <h2>Fale Conosco!</h2>
             <div class="fale-conosco">
-                <form action="" method="post" enctype="multipart/form-data">
+                <form action="" method="post" enctype="multipart/form-data" id="form-contato">
                     <label for="nome"><b>Nome:</b></label>
-                    <input type="text" id="nome" name="nome" required>
+                    <input type="text" id="nome" name="nome" placeholder="Nome" required>
 
                     <label for="email"><b>Email:</b></label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" placeholder="nome@email.com" required>
 
                     <label for="assunto"><b>Assunto:</b></label>
-                    <input type="text" id="assunto" name="assunto" required>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto" required>
 
                     <label for="mensagem"><b>Mensagem:</b></label>
-                    <textarea type="text" id="mensagem" name="mensagem" rows="10" required></textarea>
+                    <textarea type="text" id="mensagem" name="mensagem" rows="10" placeholder="Mensagem" required></textarea>
 
                     <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpar Formulário">
                 </form>
             </div>
         </section>
