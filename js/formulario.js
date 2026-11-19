@@ -73,12 +73,10 @@ form.addEventListener('submit', function (event) {
         erroNome.innerText = 'Por favor, insira seu nome.';
     }
 
-    if (!inputEmail.value.trim() === '') {
+    if (inputEmail.value.trim() === '') {
         valido = false;
         erroEmail.innerText = 'Por favor, insira um e-mail.';
-    }
-
-    if (!inputAssunto.value.includes("@") && !inputEmail.value.includes(".")) {
+    } else if (!inputAssunto.value.includes("@") && !inputEmail.value.includes(".")) {
         valido = false;
         erroEmail.innerText = 'Por favor, insira um e-mail válido.';
     }
