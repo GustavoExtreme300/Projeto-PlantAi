@@ -1,4 +1,13 @@
 /* CSS DESKTOP */
+
+.texto-erro {
+    font-weight: bold;
+    color: red;
+}
+
+:root:has(#seletor-tema option[value="escuro"]:checked) .texto-erro {
+    color: #ff3e3e;
+}
 .contato {
     display: flex;
     flex-direction: column;
