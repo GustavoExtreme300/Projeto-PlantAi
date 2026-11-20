@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PlantAí: Sugestões de plantio</title>
+    <title>Sugestões de cultivo</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/sugestoes.css">
 </head>
 
 <body>
     <header>
-        <h1 class="logo">&#127793;Plant<span class="logo-destaque">Aí</span></h1>
+        <p class="logo">&#127793;Plant<span class="logo-destaque">Aí</span></p>
 
         <label for="checkbox-abrir-menu" id="botao-abrir-menu">☰</label>
         <input type="checkbox" id="checkbox-abrir-menu">
@@ -21,7 +22,7 @@
             <a href="./projetos.html">Projetos</a>
             <a href="./como-comecar.html">Como Começar</a>
             <a href="./tipo-plantas.html">Tipos de Plantas</a>
-            <a href="./sugestoes.html">Sugestões</a>
+            <a href="./sugestoes.html" aria-current="page">Sugestões</a>
             <a href="./pragas.html">Como lidar com pragas</a>
             <a href="./calendario.html">Calendário de plantio</a>
             <a href="./referencias.html">Referências</a>
@@ -29,10 +30,194 @@
     </header>
 
     <main>
+        <div class="pagina-sugestoes">
+            <section class="sugestoes-introducao" aria-labelledby="titulo-pagina">
+                <p class="sugestoes-etiqueta">Cultivo sustentável em comunidade</p>
+                <h1 id="titulo-pagina">Sugestões de cultivo</h1>
+                <p>
+                    Uma horta saudável começa com observação e planejamento. Conhecer o espaço,
+                    combinar as tarefas e escolher plantas adequadas ao clima e à estação ajuda
+                    a aproveitar melhor os recursos e torna o cultivo mais prazeroso para todos.
+                </p>
+            </section>
+
+            <section class="sugestoes-secao" aria-labelledby="titulo-cultivo">
+                <div class="sugestoes-cabecalho">
+                    <p class="sugestoes-etiqueta">Do primeiro canteiro à colheita</p>
+                    <h2 id="titulo-cultivo">Cuidados para cultivar com confiança</h2>
+                    <p>Pequenos cuidados consistentes fazem diferença ao longo de todo o ciclo.</p>
+                </div>
+
+                <div class="sugestoes-grade">
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">01</span>
+                        <h3>Observe o local</h3>
+                        <p>
+                            Antes de plantar, visite o espaço em diferentes momentos do dia.
+                            Observe a incidência de sol, a circulação de ar, a drenagem e a
+                            disponibilidade de água.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">02</span>
+                        <h3>Planeje a luz solar</h3>
+                        <p>
+                            Agrupe as plantas de acordo com a quantidade de luz de que precisam.
+                            Verifique as necessidades específicas de cada espécie e considere
+                            a sombra que plantas maiores podem projetar.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">03</span>
+                        <h3>Prepare o solo com cuidado</h3>
+                        <p>
+                            Mantenha o solo solto e enriquecido com composto orgânico bem
+                            decomposto. Evite compactá-lo e não use resíduos de origem
+                            desconhecida na horta.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">04</span>
+                        <h3>Escolha sementes e mudas adequadas</h3>
+                        <p>
+                            Prefira variedades adaptadas à região e à época do ano. Ao
+                            transplantar uma muda, manuseie as raízes com delicadeza e siga
+                            as orientações indicadas para aquela planta.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">05</span>
+                        <h3>Respeite o espaço entre plantas</h3>
+                        <p>
+                            Consulte as recomendações de espaçamento de cada espécie. Plantas
+                            muito próximas podem competir por luz, água e nutrientes; um bom
+                            arranjo também facilita a manutenção.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">06</span>
+                        <h3>Regue no momento adequado</h3>
+                        <p>
+                            Regar pela manhã ou no fim da tarde ajuda a reduzir a evaporação.
+                            Direcione a água ao solo, observe a umidade antes de regar e ajuste
+                            a frequência conforme o clima e as necessidades das plantas.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">07</span>
+                        <h3>Alimente o solo e reduza desperdícios</h3>
+                        <p>
+                            A compostagem de restos vegetais adequados pode devolver nutrientes
+                            ao solo. Separe os resíduos corretamente e use o composto quando
+                            estiver pronto, seguindo orientações seguras de manejo.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <span class="sugestao-numero" aria-hidden="true">08</span>
+                        <h3>Registre e compartilhe o aprendizado</h3>
+                        <p>
+                            Anote espécies, datas de plantio, regas e observações. Identifique
+                            os canteiros e combine responsabilidades para que todos possam
+                            acompanhar a evolução da horta.
+                        </p>
+                    </article>
+                </div>
+
+                <aside class="sugestoes-alerta">
+                    <strong>Vale lembrar:</strong>
+                    <p>
+                        Clima, solo e variedade influenciam o cultivo. Use as dicas como ponto
+                        de partida e confirme as necessidades específicas de cada espécie com
+                        fontes locais confiáveis.
+                    </p>
+                </aside>
+            </section>
+
+            <section class="sugestoes-secao sugestoes-tecnologias" aria-labelledby="titulo-estruturas">
+                <div class="sugestoes-cabecalho">
+                    <p class="sugestoes-etiqueta">Ideias para diferentes espaços</p>
+                    <h2 id="titulo-estruturas">Estruturas e tecnologias simples</h2>
+                    <p>
+                        Soluções acessíveis podem ajudar a organizar a horta e usar os recursos
+                        com mais consciência.
+                    </p>
+                </div>
+
+                <div class="sugestoes-grade sugestoes-grade-tecnologias">
+                    <article class="sugestao-cartao">
+                        <h3>Canteiros elevados e vasos</h3>
+                        <p>
+                            Canteiros elevados podem facilitar o acesso e a organização do
+                            cultivo. Vasos são uma alternativa para varandas e pátios; escolha
+                            recipientes firmes, adequados às plantas e com drenagem.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <h3>Hortas verticais</h3>
+                        <p>
+                            Prateleiras e suportes podem aproveitar paredes e áreas pequenas.
+                            Confira se a estrutura está estável, recebe a luz necessária e
+                            permite regar e cuidar das plantas com segurança.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <h3>Gotejamento e garrafas reutilizadas</h3>
+                        <p>
+                            Sistemas simples de gotejamento podem direcionar água às raízes.
+                            Garrafas reutilizadas devem estar limpas, bem fixadas e ser usadas
+                            de forma que não acumulem água parada nem prejudiquem as plantas.
+                        </p>
+                    </article>
+
+                    <article class="sugestao-cartao">
+                        <h3>Água da chuva e proteção solar</h3>
+                        <p>
+                            A captação de chuva pode complementar a irrigação quando for
+                            permitida e feita com armazenamento protegido e seguro. Em períodos
+                            de sol intenso, avalie uma cobertura que não impeça a ventilação.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="sugestoes-secao sugestoes-iniciantes" aria-labelledby="titulo-iniciantes">
+                <div class="sugestoes-cabecalho">
+                    <p class="sugestoes-etiqueta">Todo começo pode ser simples</p>
+                    <h2 id="titulo-iniciantes">Dicas rápidas para iniciantes</h2>
+                </div>
+
+                <ul class="sugestoes-lista">
+                    <li>Comece com poucas espécies e amplie a horta conforme ganhar experiência.</li>
+                    <li>Converse com agricultores e moradores para conhecer as condições do local.</li>
+                    <li>Identifique as plantas e deixe os caminhos entre os canteiros desimpedidos.</li>
+                    <li>Combine turnos de cuidado e compartilhe as tarefas entre os participantes.</li>
+                    <li>Observe folhas e solo com frequência para perceber mudanças cedo.</li>
+                </ul>
+
+                <nav class="sugestoes-relacionadas" aria-label="Páginas relacionadas">
+                    <h3>Continue explorando</h3>
+                    <div class="sugestoes-links">
+                        <a href="./tipo-plantas.html">Conheça os tipos de plantas</a>
+                        <a href="./calendario.html">Consulte o calendário de plantio</a>
+                        <a href="./pragas.html">Aprenda a lidar com pragas</a>
+                        <a href="./como-comecar.html">Veja como começar uma horta</a>
+                    </div>
+                </nav>
+            </section>
+        </div>
     </main>
 
     <footer>
-        <h1 class="logo-escuro">&#127793;Plant<span class="logo-escuro-destaque">Aí</span></h1>
+        <p class="logo-escuro">&#127793;Plant<span class="logo-escuro-destaque">Aí</span></p>
         <nav class="menu-rodape">
             <select name="tema" id="seletor-tema">
                 <option value="claro">Tema Claro</option>
