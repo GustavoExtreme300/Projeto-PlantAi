@@ -1,0 +1,240 @@
+.pagina-sugestoes {
+    width: min(100% - 40px, 1120px);
+    margin: 0 auto;
+    padding: 48px 0 64px;
+}
+
+header .logo,
+footer .logo-escuro {
+    margin-bottom: 0;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.sugestoes-introducao {
+    padding: clamp(32px, 6vw, 64px);
+    border-radius: 20px;
+    background-color: var(--cor-destaque-2);
+    color: var(--cor-fonte-tema-escuro);
+    text-align: center;
+}
+
+.sugestoes-introducao h1 {
+    margin: 0;
+    color: var(--cor-fonte-tema-escuro);
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.sugestoes-introducao > p:last-child {
+    max-width: 760px;
+    margin: 16px auto 0;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.sugestoes-etiqueta {
+    margin: 0 0 8px;
+    color: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.sugestoes-secao {
+    margin-top: 32px;
+    padding: clamp(22px, 4vw, 40px);
+    border: 1px solid var(--cor-destaque-2);
+    border-radius: 20px;
+    background-color: var(--cor-fundo);
+    box-shadow: 0 8px 24px var(--cor-sombra-padrao);
+}
+
+.sugestoes-cabecalho {
+    margin-bottom: 24px;
+}
+
+.sugestoes-cabecalho .sugestoes-etiqueta {
+    color: var(--cor-fonte-paragrafo);
+}
+
+.sugestoes-cabecalho h2 {
+    margin: 0;
+    color: var(--cor-fonte-paragrafo);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.25;
+}
+
+.sugestoes-cabecalho > p:last-child {
+    margin: 10px 0 0;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.sugestoes-grade {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.sugestao-cartao {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid var(--cor-destaque-2);
+    border-radius: 14px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-fonte-paragrafo);
+    transition: box-shadow 0.15s ease-out;
+}
+
+.sugestao-cartao:hover {
+    box-shadow: 0 5px 14px var(--cor-sombra-padrao);
+}
+
+.sugestao-cartao h3 {
+    margin: 0 0 10px;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1.15rem;
+    line-height: 1.35;
+}
+
+.sugestao-cartao p {
+    margin: 0;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.sugestao-numero {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.sugestoes-alerta {
+    margin-top: 22px;
+    padding: 18px 20px;
+    border-left: 5px solid var(--cor-destaque);
+    border-radius: 8px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-fonte-paragrafo);
+}
+
+.sugestoes-alerta strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--cor-fonte-paragrafo);
+}
+
+.sugestoes-alerta p {
+    margin: 0;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.sugestoes-grade-tecnologias {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sugestoes-lista {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding-left: 1.4rem;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.sugestoes-lista li::marker {
+    color: var(--cor-fonte-paragrafo);
+}
+
+.sugestoes-relacionadas {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--cor-destaque-2);
+}
+
+.sugestoes-relacionadas h3 {
+    margin: 0 0 16px;
+    color: var(--cor-fonte-paragrafo);
+    font-size: 1.2rem;
+}
+
+.sugestoes-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.sugestoes-links a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: var(--cor-destaque-2);
+    color: var(--cor-fonte-tema-escuro);
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+}
+
+.sugestoes-links a:hover {
+    text-decoration: underline;
+}
+
+.sugestoes-links a:focus-visible {
+    outline: 3px solid var(--cor-fonte);
+    outline-offset: 3px;
+}
+
+@media (max-width: 899px) {
+    .pagina-sugestoes {
+        width: min(100% - 24px, 1120px);
+        padding: 24px 0 40px;
+    }
+
+    .sugestoes-introducao {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .sugestoes-secao {
+        margin-top: 20px;
+        padding: 22px 18px;
+    }
+
+    .sugestoes-cabecalho {
+        text-align: center;
+    }
+
+    .sugestoes-grade,
+    .sugestoes-grade-tecnologias {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .sugestao-cartao {
+        padding: 18px;
+        text-align: left;
+    }
+
+    .sugestoes-links {
+        flex-direction: column;
+    }
+
+    .sugestoes-links a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
