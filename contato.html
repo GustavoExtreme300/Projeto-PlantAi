@@ -70,21 +70,29 @@
             <hr class="separador">
             <h2>Fale Conosco!</h2>
             <div class="fale-conosco">
-                <form action="" method="post" enctype="multipart/form-data" id="form-contato">
+                <form id="form-contato">
                     <label for="nome"><b>Nome:</b></label>
-                    <input type="text" id="nome" name="nome" placeholder="Nome" required>
+                    <input type="text" id="nome" name="nome" placeholder="Nome">
+                    <span id="erroNome" class="texto-erro"></span>
+                    <br><br>
 
-                    <label for="email"><b>Email:</b></label>
-                    <input type="email" id="email" name="email" placeholder="nome@email.com" required>
+                    <label for="email"><b>E-mail:</b></label>
+                    <input type="text" id="email" name="email" placeholder="nome@email.com">
+                    <span id="erroEmail" class="texto-erro"></span>
 
+                    <br><br>
                     <label for="assunto"><b>Assunto:</b></label>
-                    <input type="text" id="assunto" name="assunto" placeholder="Assunto" required>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto">
+                    <span id="erroAssunto" class="texto-erro"></span>
 
+                    <br><br>
                     <label for="mensagem"><b>Mensagem:</b></label>
-                    <textarea type="text" id="mensagem" name="mensagem" rows="10" placeholder="Mensagem" required></textarea>
+                    <textarea type="text" id="mensagem" name="mensagem" rows="10" placeholder="Mensagem"></textarea>
+                    <span id="erroMsg" class="texto-erro"></span>
 
-                    <input type="submit" value="Enviar">
-                    <input type="reset" value="Limpar Formulário">
+                    <br><br>
+                    <input type="submit" value="Enviar" id="enviar">
+                    <input type="reset" value="Limpar Formulário" id="limpar">
                 </form>
             </div>
         </section>
@@ -101,6 +109,8 @@
             <a href="./contato.html">Contato</a>
         </nav>
     </footer>
+    <script src="./js/formulario.js"></script>
+    <script src="js/tema.js"></script>
 </body>
 
 </html>
