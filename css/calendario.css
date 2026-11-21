@@ -1,8 +1,3 @@
-main {
-    background-color: #f5f7ef;
-    color: var(--cor-fonte);
-}
-
 .calendario {
     width: min(100% - 40px, 1080px);
     margin: 0 auto;
@@ -12,14 +7,14 @@ main {
 .calendario-introducao {
     padding: 36px clamp(24px, 6vw, 72px);
     border-radius: 20px;
-    background: linear-gradient(120deg, #31572c, #4f772d);
-    color: white;
+    background: var(--cor-destaque-2);
+    color: var(--cor-fonte-tema-escuro);
     text-align: center;
 }
 
 .calendario-etiqueta {
     margin: 0 0 8px;
-    color: #e4efc7;
+    color: var(--cor-fonte-tema-escuro);
     font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -41,9 +36,10 @@ main {
 .calendario-conteudo {
     margin-top: 32px;
     padding: clamp(20px, 4vw, 40px);
-    border: 1px solid #e3e9d8;
+    border: 1px solid var(--cor-destaque-2);
     border-radius: 20px;
-    background-color: white;
+    background-color: var(--cor-fundo);
+    color: var(--cor-fonte-paragrafo);
     box-shadow: 0 8px 24px rgba(19, 42, 19, 0.08);
 }
 
@@ -62,7 +58,7 @@ main {
 
 .calendario-cabecalho p {
     margin: 8px 0 0;
-    color: #455347;
+    color: var(--cor-fonte-paragrafo);
     font-size: 1rem;
 }
 
@@ -79,27 +75,27 @@ main {
 .filtro-mes select {
     min-height: 44px;
     padding: 8px 36px 8px 12px;
-    border: 1px solid #718763;
+    border: 1px solid var(--cor-destaque-2);
     border-radius: 8px;
-    background-color: white;
-    color: #132a13;
+    background-color: var(--cor-fundo);
+    color: var(--cor-fonte-paragrafo);
     font: inherit;
 }
 
 .filtro-mes select:focus-visible {
-    outline: 3px solid #90a955;
+    outline: 3px solid var(--cor-destaque);
     outline-offset: 2px;
 }
 
 .resultado-filtro {
     margin: 24px 0 10px;
-    color: #455347;
+    color: var(--cor-fonte-paragrafo);
     font-size: 0.95rem;
 }
 
 .tabela-calendario {
     overflow: hidden;
-    border: 1px solid #e3e9d8;
+    border: 1px solid var(--cor-destaque-2);
     border-radius: 12px;
 }
 
@@ -110,7 +106,8 @@ main {
 }
 
 .tabela-calendario thead {
-    background-color: #edf2e5;
+    background-color: var(--cor-destaque-2);
+    color: var(--cor-fonte-tema-escuro);
 }
 
 .tabela-calendario th,
@@ -119,16 +116,17 @@ main {
 }
 
 .tabela-calendario thead th {
-    color: #31572c;
+    color: var(--cor-fonte-tema-escuro);
     font-size: 0.9rem;
 }
 
 .tabela-calendario tbody tr + tr {
-    border-top: 1px solid #e8ecdf;
+    border-top: 1px solid var(--cor-destaque-2);
 }
 
 .tabela-calendario tbody tr:hover {
-    background-color: #f8faf4;
+    background-color: var(--cor-destaque-2);
+    color: var(--cor-fonte-tema-escuro);
 }
 
 .tabela-calendario tbody th {
@@ -142,7 +140,7 @@ main {
 }
 
 .tabela-calendario td {
-    color: #344337;
+    color: inherit;
 }
 
 .tabela-calendario tr[hidden] {
@@ -152,7 +150,7 @@ main {
 .sem-resultados {
     margin: 0;
     padding: 24px;
-    color: #455347;
+    color: var(--cor-fonte-paragrafo);
     text-align: center;
 }
 
@@ -162,9 +160,9 @@ main {
     gap: 12px;
     margin-top: 20px;
     padding: 16px 18px;
-    border-left: 4px solid #90a955;
+    border-left: 4px solid var(--cor-destaque);
     border-radius: 8px;
-    background-color: #f5f7ef;
+    background-color: var(--cor-fundo);
 }
 
 .nota-calendario > span {
@@ -173,7 +171,7 @@ main {
 
 .nota-calendario p {
     margin: 0;
-    color: #344337;
+    color: var(--cor-fonte-paragrafo);
     font-size: 0.95rem;
     line-height: 1.6;
 }
@@ -221,12 +219,12 @@ main {
         display: grid;
         gap: 6px;
         padding: 12px 14px;
-        border: 1px solid #e3e9d8;
+        border: 1px solid var(--cor-destaque-2);
         border-radius: 10px;
     }
 
     .tabela-calendario tbody tr + tr {
-        border-top: 1px solid #e3e9d8;
+        border-top: 1px solid var(--cor-destaque-2);
     }
 
     .tabela-calendario tbody th,
