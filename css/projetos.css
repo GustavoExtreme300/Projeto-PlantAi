@@ -1,0 +1,387 @@
+/* CSS DESKTOP */
+
+.conteudo-projetos {
+    display: flex;
+    flex-direction: column;
+
+    gap: 1vh;
+
+    padding-top: 0;
+    padding-bottom: 1vh;
+
+    --sobreposicao-fundo: rgba(0, 0, 0, 0);
+
+    background-image:
+        linear-gradient(
+            var(--sobreposicao-fundo),
+            var(--sobreposicao-fundo)
+        ),
+        url('../img/fundo.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Tema escuro: escurece a imagem de fundo */
+:root:has(#seletor-tema option[value="escuro"]:checked) .conteudo-projetos {
+    --sobreposicao-fundo: rgba(0, 0, 0, 0.6);
+}
+
+/* Alto contraste: sem imagem de fundo, só cor sólida */
+:root:has(#seletor-tema option[value="alto-contraste"]:checked) .conteudo-projetos {
+    background-image: none;
+}
+
+/* BANNER DO TOPO: imagem de fundo, slogan e botão */
+.fundo-projetos {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 3vw;
+
+    width: 100%;
+    min-height: 400px;
+    box-sizing: border-box;
+
+    padding: 0 4vw;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url('../img/pessoas.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.frase-projetos {
+    flex: 1;
+
+    max-width: 600px;
+}
+
+.frase-projetos h2 {
+    margin: 0;
+
+    color: #ffffff;
+    font-size: 28pt;
+}
+
+.botao-participar {
+    padding: 24px 40px;
+
+    background-color: var(--cor-destaque-2);
+    border: 2px solid #ffffff;
+    border-radius: 100px;
+
+    color: #ffffff;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+
+    transition: box-shadow 0.2s;
+}
+
+.botao-participar:hover {
+    color: #ffffff;
+    text-decoration: underline;
+
+    box-shadow: 0 4px 8px var(--cor-sombra-padrao);
+}
+
+/* Blocos brancos de apoio (introdução e progresso) */
+.projetos-bloco {
+    padding: 2%;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+
+    background-color: var(--cor-fundo);
+    border-radius: 10px;
+
+    color: var(--cor-fonte-paragrafo);
+}
+
+.projetos-bloco h2 {
+    margin-top: 0;
+    padding-bottom: 8px;
+
+    border-bottom: 2px solid;
+}
+
+.projetos-bloco p {
+    text-align: justify;
+}
+
+/* LINHA DO TEMPO */
+.linha-tempo {
+    position: relative;
+
+    max-width: 1100px;
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+    padding: 20px 2vw;
+
+    list-style: none;
+
+    --cor-linha: #E8EBC8;
+}
+
+:root:has(#seletor-tema option[value="alto-contraste"]:checked) .linha-tempo {
+    --cor-linha: var(--cor-destaque);
+}
+
+/* Linha vertical central */
+.linha-tempo::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+
+    width: 4px;
+    margin-left: -2px;
+
+    background-color: var(--cor-linha);
+    border-radius: 4px;
+}
+
+.projeto {
+    position: relative;
+
+    width: 50%;
+    box-sizing: border-box;
+
+    margin-bottom: 30px;
+}
+
+.projeto:last-child {
+    margin-bottom: 0;
+}
+
+/* Ímpares: cartão à esquerda da linha */
+.projeto:nth-child(odd) {
+    padding-right: 48px;
+}
+
+/* Pares: cartão à direita da linha */
+.projeto:nth-child(even) {
+    margin-left: 50%;
+    padding-left: 48px;
+}
+
+/* Traço que liga a linha ao cartão */
+.projeto::before {
+    content: "";
+
+    position: absolute;
+    top: 40px;
+
+    width: 34px;
+    height: 4px;
+
+    background-color: var(--cor-linha);
+}
+
+/* Ponta da seta, apontando para o cartão */
+.projeto::after {
+    content: "";
+
+    position: absolute;
+    top: 32px;
+
+    width: 0;
+    height: 0;
+
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+}
+
+.projeto:nth-child(odd)::before {
+    right: 0;
+}
+
+.projeto:nth-child(odd)::after {
+    right: 34px;
+
+    border-right: 14px solid var(--cor-linha);
+}
+
+.projeto:nth-child(even)::before {
+    left: 0;
+}
+
+.projeto:nth-child(even)::after {
+    left: 34px;
+
+    border-left: 14px solid var(--cor-linha);
+}
+
+/* Bolinha sobre a linha central */
+.projeto-ponto {
+    position: absolute;
+    top: 32px;
+
+    width: 20px;
+    height: 20px;
+
+    background-color: var(--cor-linha);
+    border: 3px solid var(--cor-fundo);
+    border-radius: 50%;
+
+    box-sizing: border-box;
+}
+
+.projeto:nth-child(odd) .projeto-ponto {
+    right: -10px;
+}
+
+.projeto:nth-child(even) .projeto-ponto {
+    left: -10px;
+}
+
+/* Cartão do projeto */
+.projeto-cartao {
+    padding: 4%;
+
+    background-color: var(--cor-fundo);
+    border-radius: 10px;
+
+    color: var(--cor-fonte-paragrafo);
+}
+
+.projeto-cartao h3 {
+    margin-top: 0;
+    margin-bottom: 0;
+
+    font-size: 1.4em;
+}
+
+.projeto-cartao p {
+    margin-top: 8px;
+    margin-bottom: 0;
+
+    font-size: 12pt;
+    text-align: justify;
+}
+
+/* BARRA DE PROGRESSO */
+.progresso-comunidades {
+    appearance: none;
+    -webkit-appearance: none;
+
+    display: block;
+
+    width: 100%;
+    height: 32px;
+
+    border: 2px solid var(--cor-fonte-paragrafo);
+    border-radius: 100px;
+
+    background-color: rgba(128, 128, 128, 0.25);
+    overflow: hidden;
+}
+
+.progresso-comunidades::-webkit-progress-bar {
+    background-color: rgba(128, 128, 128, 0.25);
+}
+
+.progresso-comunidades::-webkit-progress-value {
+    background-color: var(--cor-destaque);
+    border-radius: 100px;
+}
+
+.progresso-comunidades::-moz-progress-bar {
+    background-color: var(--cor-destaque);
+    border-radius: 100px;
+}
+
+.progresso-legenda {
+    display: block;
+
+    margin-bottom: 12px;
+
+    text-align: center;
+    font-size: 14pt;
+    font-weight: bold;
+}
+
+/* CSS CELULAR */
+@media (max-width: 899px) {
+    .conteudo-projetos {
+        background-attachment: scroll;
+    }
+
+    .fundo-projetos {
+        flex-direction: column;
+        justify-content: center;
+
+        min-height: 320px;
+        padding: 40px 5vw;
+
+        text-align: center;
+    }
+
+    .frase-projetos {
+        flex: none;
+    }
+
+    .frase-projetos h2 {
+        font-size: 22pt;
+    }
+
+    .projetos-bloco {
+        padding: 5vw;
+    }
+
+    /* Linha passa para a esquerda e todos os cartões ficam à direita */
+    .linha-tempo {
+        padding-left: 0;
+        padding-right: 2vw;
+    }
+
+    .linha-tempo::before {
+        left: 24px;
+    }
+
+    .projeto,
+    .projeto:nth-child(odd),
+    .projeto:nth-child(even) {
+        width: 100%;
+
+        margin-left: 0;
+        padding-left: 58px;
+        padding-right: 0;
+    }
+
+    .projeto:nth-child(odd)::before,
+    .projeto:nth-child(even)::before {
+        left: 24px;
+        right: auto;
+
+        width: 20px;
+    }
+
+    .projeto:nth-child(odd)::after,
+    .projeto:nth-child(even)::after {
+        left: 44px;
+        right: auto;
+
+        border-right: 0;
+        border-left: 14px solid var(--cor-linha);
+    }
+
+    .projeto:nth-child(odd) .projeto-ponto,
+    .projeto:nth-child(even) .projeto-ponto {
+        left: 14px;
+        right: auto;
+    }
+}

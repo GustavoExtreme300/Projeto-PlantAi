@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PlantAí: Outros projetos</title>
+    <title>PlantAí: Projetos</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/projetos.css">
 </head>
 
 <body>
@@ -28,7 +29,86 @@
         </nav>
     </header>
 
-    <main>
+    <main class="conteudo-projetos">
+        <section class="fundo-projetos">
+            <div class="frase-projetos">
+                <h2>Cada projeto é uma semente. Plante a sua com a gente!</h2>
+            </div>
+            <a class="botao-participar" href="./contato.html">Quero participar</a>
+        </section>
+
+        <section class="projetos-bloco">
+            <h2>Nossos projetos</h2>
+            <p>
+                Conheça as iniciativas do PlantAí que ajudam comunidades a cultivar alimentos, aproveitar melhor os
+                espaços da cidade e aprender juntas.
+            </p>
+        </section>
+
+        <!-- LINHA DO TEMPO: textos provisórios, trocar pelo conteúdo definitivo -->
+        <ol class="linha-tempo">
+            <li class="projeto">
+                <span class="projeto-ponto"></span>
+                <article class="projeto-cartao">
+                    <h3>Mutirão de Plantio</h3>
+                    <p>
+                        Encontros em que vizinhos se reúnem para preparar a terra e plantar as primeiras mudas da
+                        horta, aprendendo uns com os outros.
+                    </p>
+                </article>
+            </li>
+
+            <li class="projeto">
+                <span class="projeto-ponto"></span>
+                <article class="projeto-cartao">
+                    <h3>Hortas em Lajes e Terraços</h3>
+                    <p>
+                        Apoio para que moradores montem canteiros em lajes e terraços, aproveitando espaços pequenos
+                        para cultivar hortaliças e temperos.
+                    </p>
+                </article>
+            </li>
+
+            <li class="projeto">
+                <span class="projeto-ponto"></span>
+                <article class="projeto-cartao">
+                    <h3>Áreas Verdes no Bairro</h3>
+                    <p>
+                        Transformação de calçadas e terrenos sem uso em áreas verdes comunitárias, com árvores, canteiros
+                        e espaços de convivência.
+                    </p>
+                </article>
+            </li>
+
+            <li class="projeto">
+                <span class="projeto-ponto"></span>
+                <article class="projeto-cartao">
+                    <h3>Verde Dentro de Casa</h3>
+                    <p>
+                        Dicas para cultivar plantas e temperos em vasos dentro de apartamentos e casas, levando a
+                        natureza para o dia a dia.
+                    </p>
+                </article>
+            </li>
+
+            <li class="projeto">
+                <span class="projeto-ponto"></span>
+                <article class="projeto-cartao">
+                    <h3>Colheita Compartilhada</h3>
+                    <p>
+                        Divisão dos alimentos colhidos entre as famílias participantes, ajudando a combater a
+                        insegurança alimentar e o desperdício.
+                    </p>
+                </article>
+            </li>
+        </ol>
+
+        <!-- BARRA DE PROGRESSO: trocar os números 12 e 20 pelos valores reais -->
+        <section class="projetos-bloco">
+            <h2>Comunidades que já cultivam com o PlantAí</h2>
+            <label for="comunidades-participantes" class="progresso-legenda">12 de 20 comunidades participando</label>
+            <progress id="comunidades-participantes" class="progresso-comunidades" value="12" max="20">60%</progress>
+        </section>
     </main>
 
     <footer>
