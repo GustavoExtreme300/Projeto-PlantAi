@@ -181,7 +181,7 @@ footer .logo-escuro {
     justify-content: center;
     padding: 10px 16px;
     border-radius: 10px;
-    background-color: var(--cor-destaque-2);
+    background-color: var(--cor-destaque);
     color: var(--cor-fonte-tema-escuro);
     font-weight: 700;
     line-height: 1.4;
