@@ -62,6 +62,16 @@
 
 /* CSS DESKTOP */
 
+.separador {
+    width: 100%;
+    border-color: var(--cor-destaque);
+}
+
+.separador-preto {
+    width: 100%;
+    border-color: var(--cor-fonte-paragrafo);
+}
+
 #seletor-tema {
     aspect-ratio: 6/2;
     border: 2px solid transparent;
