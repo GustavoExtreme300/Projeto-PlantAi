@@ -1,0 +1,164 @@
+/* CSS DESKTOP */
+
+.conteudo-comecar {
+    display: flex;
+    flex-direction: column;
+
+    gap: 1vh;
+
+    padding-top: 0;
+    padding-bottom: 1vh;
+}
+
+/* BANNER DO TOPO: imagem de fundo e título */
+.fundo-comecar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 220px;
+    box-sizing: border-box;
+
+    padding: 0 4vw;
+
+    background-image: url('../img/fundo.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.fundo-comecar h2 {
+    margin: 0;
+
+    color: #ffffff;
+    font-size: 34pt;
+    text-align: center;
+}
+
+/* TEXTO EXPLICATIVO: um único bloco de leitura */
+.comecar-texto {
+    padding: 3%;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+
+    background-color: var(--cor-fundo);
+    border-radius: 10px;
+
+    color: var(--cor-fonte-paragrafo);
+}
+
+.etapas {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+    counter-reset: etapa;
+}
+
+.etapa {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    padding: 24px 0;
+
+    counter-increment: etapa;
+}
+
+.etapa:first-child {
+    padding-top: 0;
+}
+
+.etapa + .etapa {
+    border-top: 1px solid rgba(128, 128, 128, 0.45);
+}
+
+/* Número da etapa, gerado pelo próprio CSS */
+.etapa::before {
+    content: counter(etapa);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 56px;
+    height: 56px;
+
+    background-color: var(--cor-destaque-2);
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+.etapa-conteudo {
+    min-width: 0;
+}
+
+.etapa-conteudo h3 {
+    margin: 0 0 8px 0;
+
+    font-size: 1.4em;
+}
+
+.etapa-conteudo p {
+    margin: 0;
+
+    text-align: justify;
+}
+
+/* Imagem do guia, logo no começo do texto */
+.guia-imagem {
+    margin: 0 0 28px 0;
+}
+
+.guia-imagem img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 10px;
+}
+
+/* Parágrafo de fechamento, depois das etapas */
+.comecar-final {
+    margin: 0;
+    padding-top: 24px;
+
+    border-top: 2px solid;
+
+    text-align: justify;
+}
+
+/* CSS CELULAR */
+@media (max-width: 899px) {
+    .fundo-comecar {
+        min-height: 160px;
+    }
+
+    .fundo-comecar h2 {
+        font-size: 26pt;
+    }
+
+    .comecar-texto {
+        padding: 5vw;
+    }
+
+    .etapa {
+        gap: 14px;
+    }
+
+    .etapa::before {
+        width: 42px;
+        height: 42px;
+
+        font-size: 1.3em;
+    }
+}
