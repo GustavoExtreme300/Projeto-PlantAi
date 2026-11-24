@@ -8,6 +8,7 @@
 :root:has(#seletor-tema option[value="escuro"]:checked) .texto-erro {
     color: #ff3e3e;
 }
+
 .contato {
     display: flex;
     flex-direction: column;
@@ -19,11 +20,6 @@
     border-radius: 10px;
 
     background-color: var(--cor-fundo);
-}
-
-.separador {
-    width: 100%;
-    border-color: var(--cor-destaque-2);
 }
 
 .nomes {
@@ -38,7 +34,7 @@
 
 .nome {
     padding-bottom: 20px;
-    border-bottom: 2px solid var(--cor-destaque-2);
+    border-bottom: 2px solid var(--cor-destaque);
 }
 
 #ultimo-nome {
@@ -67,7 +63,7 @@
   margin-top: 10px;
   margin-bottom: 10px;
   box-sizing: border-box;
-  border: 2px solid var(--cor-destaque-2);
+  border: 2px solid var(--cor-destaque);
   border-radius: 8px;
 
   resize: none;
@@ -81,7 +77,7 @@
     width: 30%;
     padding: 10px;
     color: var(--cor-fonte-tema-escuro);
-    background-color: var(--cor-destaque-2);
+    background-color: var(--cor-destaque);
     border: 2px solid transparent;
     border-radius: 10px;
     cursor: pointer;

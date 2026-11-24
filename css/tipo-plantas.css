@@ -1,21 +1,10 @@
 /* CSS DESKTOP */
 
-.separador {
-    width: 100%;
-    border-color: var(--cor-destaque-2);
-}
-
-.separador-preto {
-    width: 100%;
-    border-color: var(--cor-fonte-paragrafo);
-}
-
 .plantas {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 
-    /* background-color: var(--cor-fundo); */
     border-radius: 10px;
     
     margin: 1vw;
@@ -58,21 +47,19 @@
     flex-direction: column;
     justify-content: center;
     flex: 1;
-    /* border: 1px solid black; */
-
+    border-left: 1px solid var(--cor-destaque-2);
+    margin-top: 1%;
+    margin-bottom: 1%;
     margin-left: 1%;
-    padding: 1%;
+    padding: 2%;
 }
 
 .planta > img {
     width: 25%;
-    /* border: 1px solid black; */
-    border-top-left-radius: 20px;
-    border-bottom-left-radius: 20px;
-    border-right: 1px solid var(--cor-fonte-paragrafo);
+    border-radius: 30px;
     margin-top: 1%;
     margin-bottom: 1%;
-    padding-right: 1%;
+    margin-left: 1%;
 }
 
 /* CSS CELULAR */
@@ -84,13 +71,21 @@
     .planta {
         flex-direction: column;
         align-items: center;
-
     }
 
     .planta > img {
-        width: 95%;
-        padding-right: 0;
-        border-right: 0;
-        border-radius: 0;
+        width: 100%;
+        padding: 0;
+        margin: 0;
     }
+
+    .descricao-planta {
+        border: 0;
+        margin: 0;
+        padding: 5%;
+    }
+}
+
+:root:has(#seletor-tema option[value="escuro"]:checked) .planta > img {
+    border: 1px solid #565656;
 }

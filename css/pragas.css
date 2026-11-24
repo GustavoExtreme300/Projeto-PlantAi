@@ -1,0 +1,18 @@
+.pragas {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    text-align: justify;
+
+    margin: 2vw;
+    padding: 3vw;
+    padding-bottom: 0;
+    border-radius: 10px;
+
+    background-color: var(--cor-fundo);
+}
+
+.checklist {
+    font-size: 14pt;
+}
