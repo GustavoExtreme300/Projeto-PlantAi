@@ -124,7 +124,7 @@
     border-top: 1px solid var(--cor-destaque-2);
 }
 
-.tabela-calendario tbody tr:hover {
+.tabela-calendario tbody tr:hover, .tabela-calendario tbody tr:focus {
     background-color: var(--cor-destaque-2);
     color: var(--cor-fonte-tema-escuro);
 }

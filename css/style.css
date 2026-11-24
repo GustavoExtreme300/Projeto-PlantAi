@@ -61,7 +61,6 @@
 }
 
 /* CSS DESKTOP */
-
 .separador {
     width: 100%;
     border-color: var(--cor-destaque);
@@ -80,7 +79,7 @@
     transition: border-color 0.1s ease-out;
 }
 
-#seletor-tema:hover {
+#seletor-tema:hover, #seletor-tema:focus {
     border-color: var(--cor-destaque-logo-tema-escuro);
 }
 
@@ -125,7 +124,7 @@ a {
     color: var(--cor-fonte);
 }
 
-a:hover {
+a:hover, a:focus {
     color: var(--cor-link);
 }
 
@@ -189,7 +188,7 @@ footer {
     font-size: 1em;
 }
 
-.menu>a {
+.menu a {
     text-decoration: none;
     text-align: center;
 
@@ -199,7 +198,7 @@ footer {
     border-color: var(--cor-fonte);
 }
 
-.menu>a:hover {
+.menu a:hover, .menu a:focus {
     border-color: var(--cor-link);
 }
 
@@ -215,7 +214,7 @@ footer {
     font-size: 1em;
 }
 
-.menu-rodape>a {
+.menu-rodape a {
     color: var(--cor-fonte-tema-escuro);
 
     text-decoration: none;
@@ -227,7 +226,7 @@ footer {
     border-color: var(--cor-fonte-tema-escuro);
 }
 
-.menu-rodape>a:hover {
+.menu-rodape a:hover, .menu-rodape a:focus {
     color: var(--cor-destaque);
 
     border-color: var(--cor-destaque);
@@ -290,7 +289,7 @@ footer {
         transition: transform 0.3s;
     }
 
-    .menu>a {
+    .menu a {
         display: flex;
 
         flex: 1;
@@ -311,7 +310,7 @@ footer {
         overflow-wrap: break-word;
     }
 
-    .menu>a:hover {
+    .menu a:hover .menu a:focus {
         background-color: rgba(0, 0, 0, 0.4);
         border-color: var(--cor-fonte-tema-escuro);
     }

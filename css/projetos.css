@@ -88,7 +88,7 @@
     transition: box-shadow 0.2s;
 }
 
-.botao-participar:hover {
+.botao-participar:hover, .botao-participar:focus {
     color: #ffffff;
     text-decoration: underline;
 
@@ -298,7 +298,7 @@
     transition: box-shadow 0.2s;
 }
 
-.botao-visitar:hover {
+.botao-visitar:hover, .botao-visitar:focus {
     color: #ffffff;
     text-decoration: underline;
 

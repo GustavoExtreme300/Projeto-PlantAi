@@ -32,7 +32,7 @@
     transition: box-shadow 0.1s ease-out;
 }
 
-.planta:hover {
+.planta:hover, .planta:focus {
     box-shadow: 0 5px 5px 0 var(--cor-sombra-padrao);
 }
 

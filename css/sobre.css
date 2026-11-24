@@ -89,7 +89,7 @@
     transition: box-shadow 0.2s;
 }
 
-.sobre-final .botao-comecar:hover {
+.sobre-final .botao-comecar:hover, .botao-comecar:focus {
     color: #ffffff;
     text-decoration: underline;
 

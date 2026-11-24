@@ -103,7 +103,7 @@
     transition: box-shadow 0.2s;
 }
 
-.botao-descubra-mais:hover {
+.botao-descubra-mais:hover, .botao-descubra-mais:focus {
     color: var(--cor-fonte-tema-escuro);
 
     text-decoration: underline;

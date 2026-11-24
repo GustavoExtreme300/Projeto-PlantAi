@@ -89,7 +89,7 @@ footer .logo-escuro {
     transition: box-shadow 0.15s ease-out;
 }
 
-.sugestao-cartao:hover {
+.sugestao-cartao:hover, .sugestao-cartao:focus {
     box-shadow: 0 5px 14px var(--cor-sombra-padrao);
 }
 
@@ -189,7 +189,7 @@ footer .logo-escuro {
     text-decoration: none;
 }
 
-.sugestoes-links a:hover {
+.sugestoes-links a:hover, .sugestoes-links a:focus {
     text-decoration: underline;
 }
 
