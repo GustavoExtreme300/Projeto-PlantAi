@@ -16,3 +16,9 @@
 .checklist {
     font-size: 14pt;
 }
+
+@media (max-width: 899px) {
+    .checklist {
+        padding-left: 5vw;
+    }
+}
