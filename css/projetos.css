@@ -273,6 +273,38 @@
     text-align: justify;
 }
 
+/* Botões de link externo dentro dos cartões */
+.projeto-links {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 14px;
+}
+
+.botao-visitar {
+    padding: 10px 22px;
+
+    background-color: var(--cor-destaque-2);
+    border-radius: 100px;
+
+    color: #ffffff;
+    font-size: 11pt;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+
+    transition: box-shadow 0.2s;
+}
+
+.botao-visitar:hover {
+    color: #ffffff;
+    text-decoration: underline;
+
+    box-shadow: 0 4px 8px var(--cor-sombra-padrao);
+}
+
 /* BARRA DE PROGRESSO */
 .progresso-comunidades {
     appearance: none;
