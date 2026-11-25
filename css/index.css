@@ -30,21 +30,27 @@
     font-size: 24pt;
 }
 
-.secao-principal {
+.secao-principal, .secao-video {
     display: flex;
     flex-direction: row;
 
     justify-content: space-between;
     
     background-color: var(--cor-fundo);
+    margin: 1vw;
+    padding: 2vw;
     border-radius: 10px;
+}
 
-    padding: 1%;
-    margin-left: 0.5vw;
-    margin-right: 0.5vw;
+.secao-video {
+    flex-direction: column;
+    margin-top: 2vw;
+    padding-top: 1vw;
+}
 
-    margin-top: 1vh;
-    margin-bottom: 1vh;
+.secao-video iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
 }
 
 .bloco-texto {
