@@ -71,23 +71,23 @@
             <h2 tabindex="0">Fale Conosco!</h2>
             <div class="fale-conosco">
                 <form id="form-contato">
-                    <label for="nome"><b>Nome:</b></label>
-                    <input type="text" id="nome" name="nome" placeholder="Nome">
+                    <label for="nome"><b>Nome:</b> <span class="item-obrigatorio">*</span></label>
+                    <input type="text" id="nome" name="nome" placeholder="Nome" aria-required="true">
                     <span id="erroNome" class="texto-erro"></span>
                     <br><br>
 
-                    <label for="email"><b>E-mail:</b></label>
-                    <input type="text" id="email" name="email" placeholder="nome@email.com">
+                    <label for="email"><b>E-mail:</b> <span class="item-obrigatorio">*</span></label>
+                    <input type="text" id="email" name="email" placeholder="nome@email.com" aria-required="true">
                     <span id="erroEmail" class="texto-erro"></span>
 
                     <br><br>
-                    <label for="assunto"><b>Assunto:</b></label>
-                    <input type="text" id="assunto" name="assunto" placeholder="Assunto">
+                    <label for="assunto"><b>Assunto:</b> <span class="item-obrigatorio">*</span></label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto" aria-required="true">
                     <span id="erroAssunto" class="texto-erro"></span>
 
                     <br><br>
-                    <label for="mensagem"><b>Mensagem:</b></label>
-                    <textarea id="mensagem" name="mensagem" rows="10" placeholder="Mensagem"></textarea>
+                    <label for="mensagem"><b>Mensagem:</b> <span class="item-obrigatorio">*</span></label>
+                    <textarea id="mensagem" name="mensagem" rows="10" placeholder="Mensagem" aria-required="true"></textarea>
                     <span id="erroMsg" class="texto-erro"></span>
 
                     <br><br>

@@ -5,7 +5,11 @@
     color: red;
 }
 
-:root:has(#seletor-tema option[value="escuro"]:checked) .texto-erro {
+.item-obrigatorio {
+    color: red;
+}
+
+:root:has(#seletor-tema option[value="escuro"]:checked) .texto-erro, :root:has(#seletor-tema option[value="escuro"]:checked) .item-obrigatorio {
     color: #ff3e3e;
 }
 
