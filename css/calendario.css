@@ -62,37 +62,6 @@
     font-size: 1rem;
 }
 
-.filtro-mes {
-    display: grid;
-    gap: 7px;
-    min-width: min(100%, 220px);
-}
-
-.filtro-mes label {
-    font-weight: 700;
-}
-
-.filtro-mes select {
-    min-height: 44px;
-    padding: 8px 36px 8px 12px;
-    border: 1px solid var(--cor-destaque-2);
-    border-radius: 8px;
-    background-color: var(--cor-fundo);
-    color: var(--cor-fonte-paragrafo);
-    font: inherit;
-}
-
-.filtro-mes select:focus-visible {
-    outline: 3px solid var(--cor-destaque);
-    outline-offset: 2px;
-}
-
-.resultado-filtro {
-    margin: 24px 0 10px;
-    color: var(--cor-fonte-paragrafo);
-    font-size: 0.95rem;
-}
-
 .tabela-calendario {
     overflow: hidden;
     border: 1px solid var(--cor-destaque-2);
