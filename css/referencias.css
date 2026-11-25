@@ -58,6 +58,30 @@
     line-height: 1.6;
 }
 
+.referencias-conteudo ul {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.referencias-conteudo li {
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.referencias-conteudo li:last-child {
+    margin-bottom: 0;
+}
+
+.referencias-conteudo a {
+    color: var(--cor-fonte-paragrafo);
+}
+
+.referencias-conteudo a:hover,
+.referencias-conteudo a:focus {
+    color: var(--cor-destaque-2);
+}
+
 .referencias-vazio {
     display: grid;
     justify-items: center;
