@@ -232,6 +232,20 @@ footer {
     border-color: var(--cor-destaque);
 }
 
+.audio-pag {
+    display: flex;
+    flex-direction: column;
+    
+    background-color: var(--cor-fundo);
+    margin: 1vw;
+    padding: 2vw;
+    border-radius: 10px;
+}
+
+#audio {
+    width: 100%;
+}
+
 /* CSS CELULAR */
 @media (max-width: 899px) {
     header {
